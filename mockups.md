@@ -1,1 +1,1 @@
-[[/wiki/firstMockup.jpg][/wiki/secondMockup.jpg]]
+[[/wiki/firstMockup.jpg]][[/wiki/secondMockup.jpg]]
